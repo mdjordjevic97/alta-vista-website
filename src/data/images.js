@@ -11,5 +11,6 @@ export const images = {
   greenField: unsplash('photo-1630277975641-38748ee8f41a', 800),
   droneFlying: unsplash('photo-1713952160141-8364b2fca485', 800),
   cropRows: unsplash('photo-1574943320219-553eb213f72d', 800),
-  greenhouse: unsplash('photo-1585500001502-59c5e5a0b3b4', 800),
+  ndviField: unsplash('photo-1499529112087-3cb3b73cec95', 800),
+  greenhouse: '/greenhouse.jpg',
 }

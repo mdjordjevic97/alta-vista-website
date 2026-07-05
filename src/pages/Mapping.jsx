@@ -3,10 +3,10 @@ import FeatureItem from '../components/FeatureItem'
 import CTASection from '../components/CTASection'
 import { getServices } from '../data/services'
 import { images } from '../data/images'
-import { Map, Mountain, Ruler } from 'lucide-react'
+import { BarChart3, Bug, Droplet, Map } from 'lucide-react'
 import { useTranslation } from '../i18n/LanguageContext'
 
-const icons = [Map, Mountain, Ruler]
+const icons = [BarChart3, Bug, Droplet, Map]
 
 export default function Mapping() {
   const { t } = useTranslation()
@@ -26,7 +26,7 @@ export default function Mapping() {
             </div>
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-                <img src={images.droneWithMountain} alt="" className="img-cover" />
+                <img src={images.ndviField} alt="" className="img-cover" />
               </div>
               <div className="absolute -bottom-5 -right-5 w-36 h-36 bg-primary-100 rounded-2xl -z-10" />
               <div className="absolute -top-5 -left-5 w-24 h-24 bg-primary-50 rounded-2xl -z-10" />
@@ -44,7 +44,7 @@ export default function Mapping() {
             <span className="inline-block text-primary-600 font-semibold text-sm tracking-wide uppercase mb-3">{t.common.capabilities}</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">{t.mapping.whatWeOffer}</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {service.features.map((feature, i) => (
               <FeatureItem key={feature.title} icon={icons[i]} title={feature.title} description={feature.description} />
             ))}

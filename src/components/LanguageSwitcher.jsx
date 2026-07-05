@@ -32,6 +32,9 @@ function Flag({ code, size = 20 }) {
         <rect width="36" height="8" fill="#FFFFFF"/>
         <rect y="8" width="36" height="8" fill="#0B4EA2"/>
         <rect y="16" width="36" height="8" fill="#EE1C25"/>
+        <path d="M4 6 C4 6 4 4 4 3 C4 1.5 6 1.5 6 3 L6 4 C6 4 8 3.5 8 3 C8 1.5 10 1.5 10 3 L10 4 C10 4 12 3.5 12 3 C12 1.5 14 1.5 14 3 C14 4 14 6 14 6 C14 9 9 12 9 14 C9 12 4 9 4 6Z" fill="#FFFFFF" opacity="0.9"/>
+        <path d="M7.5 5 L9 3.5 L10.5 5 L9 6.5Z" fill="#0B4EA2"/>
+        <path d="M9 5.5 L9 9 M7.5 7 L10.5 7" stroke="#FFFFFF" strokeWidth="0.8"/>
       </svg>
     ),
     ro: (

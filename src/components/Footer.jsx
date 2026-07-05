@@ -75,11 +75,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-sm">
                 <Mail size={16} className="mt-0.5 text-primary-400 shrink-0" />
-                <span>info@altavista.rs</span>
+                <span>info@dron-alta-vista.rs</span>
               </li>
               <li className="flex items-start gap-3 text-sm">
                 <MapPin size={16} className="mt-0.5 text-primary-400 shrink-0" />
-                <span>Vladimira Mitrovića 10, Beograd</span>
+                <span>Beograd, Srbija</span>
               </li>
             </ul>
           </div>

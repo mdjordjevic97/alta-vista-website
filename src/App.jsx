@@ -5,7 +5,6 @@ import ScrollToTop from './components/ScrollToTop'
 import Home from './pages/Home'
 import Mapping from './pages/Mapping'
 import Spraying from './pages/Spraying'
-import Analysis from './pages/Analysis'
 import Monitoring from './pages/Monitoring'
 import Shading from './pages/Shading'
 import Fleet from './pages/Fleet'
@@ -22,7 +21,6 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/mapiranje" element={<Mapping />} />
           <Route path="/prskanje" element={<Spraying />} />
-          <Route path="/analiza" element={<Analysis />} />
           <Route path="/nadzor" element={<Monitoring />} />
           <Route path="/sencenje" element={<Shading />} />
           <Route path="/flota" element={<Fleet />} />
