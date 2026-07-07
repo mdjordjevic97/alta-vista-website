@@ -192,11 +192,11 @@ export default {
   drones: {
     'agras-t100': {
       category: 'Prskanje useva',
-      description: 'Najnapredniji poljoprivredni dron za prskanje useva. Sa kapacitetom rezervoara od 50L i širinom prskanja do 12 metara, T100 pokriva velike površine u rekordnom vremenu.',
+      description: 'Najnapredniji poljoprivredni dron za prskanje useva. Sa kapacitetom rezervoara od 100L i širinom prskanja do 13 metara, T100 pokriva velike površine u rekordnom vremenu.',
       specs: [
-        { label: 'Kapacitet rezervoara', value: '50 L' },
-        { label: 'Širina prskanja', value: 'Do 12 m' },
-        { label: 'Brzina leta', value: 'Do 12 m/s' },
+        { label: 'Kapacitet rezervoara', value: '100 L' },
+        { label: 'Širina prskanja', value: 'Do 13 m' },
+        { label: 'Brzina leta', value: 'Do 13,8 m/s' },
         { label: 'Vreme leta', value: 'Do 22 min' },
         { label: 'Efikasnost', value: 'Do 21 ha/h' },
         { label: 'IP zaštita', value: 'IP67' },

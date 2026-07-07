@@ -192,11 +192,11 @@ export default {
   drones: {
     'agras-t100': {
       category: 'Növénypermetezés',
-      description: 'A legfejlettebb mezőgazdasági drón növénypermetezéshez. 50 literes tartálykapacitással és akár 12 méteres permetezési szélességgel a T100 rekordidő alatt fed le nagy területeket.',
+      description: 'A legfejlettebb mezőgazdasági drón növénypermetezéshez. 100 literes tartálykapacitással és akár 13 méteres permetezési szélességgel a T100 rekordidő alatt fed le nagy területeket.',
       specs: [
-        { label: 'Tartálykapacitás', value: '50 L' },
-        { label: 'Permetezési szélesség', value: 'Akár 12 m' },
-        { label: 'Repülési sebesség', value: 'Akár 12 m/s' },
+        { label: 'Tartálykapacitás', value: '100 L' },
+        { label: 'Permetezési szélesség', value: 'Akár 13 m' },
+        { label: 'Repülési sebesség', value: 'Akár 13,8 m/s' },
         { label: 'Repülési idő', value: 'Akár 22 perc' },
         { label: 'Hatékonyság', value: 'Akár 21 ha/h' },
         { label: 'IP-védelem', value: 'IP67' },

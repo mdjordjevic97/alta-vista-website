@@ -192,11 +192,11 @@ export default {
   drones: {
     'agras-t100': {
       category: 'Stropirea culturilor',
-      description: 'Cea mai avansată dronă agricolă pentru stropirea culturilor. Cu capacitatea rezervorului de 50L și lățimea de stropire de până la 12 metri, T100 acoperă suprafețe mari într-un timp record.',
+      description: 'Cea mai avansată dronă agricolă pentru stropirea culturilor. Cu capacitatea rezervorului de 100L și lățimea de stropire de până la 13 metri, T100 acoperă suprafețe mari într-un timp record.',
       specs: [
-        { label: 'Capacitatea rezervorului', value: '50 L' },
-        { label: 'Lățimea de stropire', value: 'Până la 12 m' },
-        { label: 'Viteza de zbor', value: 'Până la 12 m/s' },
+        { label: 'Capacitatea rezervorului', value: '100 L' },
+        { label: 'Lățimea de stropire', value: 'Până la 13 m' },
+        { label: 'Viteza de zbor', value: 'Până la 13,8 m/s' },
         { label: 'Timp de zbor', value: 'Până la 22 min' },
         { label: 'Eficiență', value: 'Până la 21 ha/h' },
         { label: 'Protecție IP', value: 'IP67' },

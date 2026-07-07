@@ -192,11 +192,11 @@ export default {
   drones: {
     'agras-t100': {
       category: 'Crop spraying',
-      description: 'The most advanced agricultural drone for crop spraying. With a 50L tank capacity and spray width of up to 12 meters, the T100 covers large areas in record time.',
+      description: 'The most advanced agricultural drone for crop spraying. With a 100L tank capacity and spray width of up to 13 meters, the T100 covers large areas in record time.',
       specs: [
-        { label: 'Tank capacity', value: '50 L' },
-        { label: 'Spray width', value: 'Up to 12 m' },
-        { label: 'Flight speed', value: 'Up to 12 m/s' },
+        { label: 'Tank capacity', value: '100 L' },
+        { label: 'Spray width', value: 'Up to 13 m' },
+        { label: 'Flight speed', value: 'Up to 13.8 m/s' },
         { label: 'Flight time', value: 'Up to 22 min' },
         { label: 'Efficiency', value: 'Up to 21 ha/h' },
         { label: 'IP protection', value: 'IP67' },

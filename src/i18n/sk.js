@@ -192,11 +192,11 @@ export default {
   drones: {
     'agras-t100': {
       category: 'Postrekovanie plodin',
-      description: 'Najpokrocilejsi polnohospodarsky dron na postrekovanie plodin. S kapacitou nadrze 50L a sirkou postrekovania do 12 metrov, T100 pokryva velke plochy v rekordnom case.',
+      description: 'Najpokrocilejsi polnohospodarsky dron na postrekovanie plodin. S kapacitou nadrze 100L a sirkou postrekovania do 13 metrov, T100 pokryva velke plochy v rekordnom case.',
       specs: [
-        { label: 'Kapacita nadrze', value: '50 L' },
-        { label: 'Sirka postrekovania', value: 'Do 12 m' },
-        { label: 'Rychlost letu', value: 'Do 12 m/s' },
+        { label: 'Kapacita nadrze', value: '100 L' },
+        { label: 'Sirka postrekovania', value: 'Do 13 m' },
+        { label: 'Rychlost letu', value: 'Do 13,8 m/s' },
         { label: 'Cas letu', value: 'Do 22 min' },
         { label: 'Efektivita', value: 'Do 21 ha/h' },
         { label: 'IP ochrana', value: 'IP67' },
