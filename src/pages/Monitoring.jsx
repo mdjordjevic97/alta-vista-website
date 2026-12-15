@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import HeroSection from '../components/HeroSection'
 import FeatureItem from '../components/FeatureItem'
 import CTASection from '../components/CTASection'
@@ -14,6 +15,13 @@ export default function Monitoring() {
 
   return (
     <>
+      <Helmet>
+        <title>{service.title} | Alta Vista</title>
+        <meta name="description" content={service.heroSubtitle} />
+        <meta property="og:title" content={`${service.title} | Alta Vista`} />
+        <meta property="og:description" content={service.heroSubtitle} />
+        <link rel="canonical" href="https://dron-alta-vista.rs/nadzor" />
+      </Helmet>
       <HeroSection title={service.title} subtitle={service.heroSubtitle} ctaText={t.monitoring.ctaText} ctaLink="/kontakt" />
       <section className="py-16 sm:py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

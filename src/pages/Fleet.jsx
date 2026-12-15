@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import { CheckCircle, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import HeroSection from '../components/HeroSection'
@@ -6,7 +7,7 @@ import { getDrones } from '../data/drones'
 import { images } from '../data/images'
 import { useTranslation } from '../i18n/LanguageContext'
 
-function DroneCard({ drone, reverse }) {
+function DroneCard({ drone, reverse, learnMoreLabel }) {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
       <div className={reverse ? 'lg:order-2' : ''}>
@@ -40,6 +41,14 @@ function DroneCard({ drone, reverse }) {
             </div>
           ))}
         </div>
+        {drone.path && (
+          <div className="mt-6">
+            <Link to={drone.path} className="inline-flex items-center gap-2 text-primary-600 font-semibold hover:gap-3 transition-all">
+              {learnMoreLabel}
+              <ArrowRight size={16} />
+            </Link>
+          </div>
+        )}
       </div>
     </div>
   )
@@ -51,11 +60,17 @@ export default function Fleet() {
 
   return (
     <>
+      <Helmet>
+        <title>Flota dronova | Alta Vista</title>
+        <meta name="description" content="DJI Agras T100 za prskanje i DJI Mavic 3 Multispectral za mapiranje i analizu — profesionalna flota dronova za poljoprivredu." />
+        <meta property="og:title" content="Flota dronova | Alta Vista" />
+        <link rel="canonical" href="https://dron-alta-vista.rs/flota" />
+      </Helmet>
       <HeroSection title={t.fleet.heroTitle} subtitle={t.fleet.heroSubtitle} />
       <section className="py-16 sm:py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 lg:space-y-28">
           {drones.map((drone, i) => (
-            <DroneCard key={drone.id} drone={drone} reverse={i % 2 === 1} />
+            <DroneCard key={drone.id} drone={drone} reverse={i % 2 === 1} learnMoreLabel={t.common.learnMore} />
           ))}
         </div>
       </section>
@@ -67,7 +82,7 @@ export default function Fleet() {
               <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{t.fleet.proEquip}</h2>
               <p className="text-primary-100 mb-6">{t.fleet.proEquipDesc}</p>
               <Link to="/kontakt" className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 text-white px-5 py-2.5 rounded-xl font-medium hover:bg-white/30 transition-all">
-                {t.fleet.scheduleDemo}
+                {t.home.ctaContact}
                 <ArrowRight size={16} />
               </Link>
             </div>

@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
 import { Menu, X, ChevronDown } from 'lucide-react'
 import { getServices, servicesMeta } from '../data/services'
+import { getDrones, dronesMeta } from '../data/drones'
 import Logo from './Logo'
 import LanguageSwitcher from './LanguageSwitcher'
 import { useTranslation } from '../i18n/LanguageContext'
@@ -10,13 +11,18 @@ export default function Navbar() {
   const { t } = useTranslation()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [servicesOpen, setServicesOpen] = useState(false)
+  const [fleetOpen, setFleetOpen] = useState(false)
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false)
+  const [mobileFleetOpen, setMobileFleetOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const dropdownRef = useRef(null)
+  const fleetDropdownRef = useRef(null)
   const location = useLocation()
 
   const services = getServices(t)
+  const drones = getDrones(t)
   const isServiceActive = servicesMeta.some(s => location.pathname === s.path)
+  const isFleetActive = location.pathname === '/flota' || dronesMeta.some(d => d.path && location.pathname === d.path)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10)
@@ -29,6 +35,9 @@ export default function Navbar() {
       if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
         setServicesOpen(false)
       }
+      if (fleetDropdownRef.current && !fleetDropdownRef.current.contains(e.target)) {
+        setFleetOpen(false)
+      }
     }
     document.addEventListener('mousedown', onClick)
     return () => document.removeEventListener('mousedown', onClick)
@@ -37,6 +46,7 @@ export default function Navbar() {
   useEffect(() => {
     setMobileOpen(false)
     setServicesOpen(false)
+    setFleetOpen(false)
   }, [location.pathname])
 
   return (
@@ -100,18 +110,40 @@ export default function Navbar() {
               )}
             </div>
 
-            <NavLink
-              to="/flota"
-              className={({ isActive }) =>
-                `px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  isActive
+            <div ref={fleetDropdownRef} className="relative">
+              <button
+                type="button"
+                onClick={() => setFleetOpen(!fleetOpen)}
+                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  isFleetActive
                     ? 'text-primary-700 bg-primary-50'
                     : 'text-gray-600 hover:text-primary-700 hover:bg-gray-50'
-                }`
-              }
-            >
-              {t.nav.fleet}
-            </NavLink>
+                }`}
+              >
+                {t.nav.fleet}
+                <ChevronDown size={16} className={`transition-transform ${fleetOpen ? 'rotate-180' : ''}`} />
+              </button>
+
+              {fleetOpen && (
+                <div className="absolute top-full left-0 mt-1 w-56 bg-white rounded-xl shadow-xl border border-gray-100 py-2 animate-fade-in-up" style={{ animationDuration: '0.15s' }}>
+                  {drones.map(drone => (
+                    <NavLink
+                      key={drone.id}
+                      to={drone.path}
+                      className={({ isActive }) =>
+                        `flex items-center gap-3 px-4 py-2.5 text-sm transition-colors ${
+                          isActive
+                            ? 'text-primary-700 bg-primary-50'
+                            : 'text-gray-600 hover:text-primary-700 hover:bg-gray-50'
+                        }`
+                      }
+                    >
+                      {drone.name}
+                    </NavLink>
+                  ))}
+                </div>
+              )}
+            </div>
 
             <NavLink
               to="/kontakt"
@@ -199,19 +231,40 @@ export default function Navbar() {
               )}
             </div>
 
-            <NavLink
-              to="/flota"
-              onClick={() => setMobileOpen(false)}
-              className={({ isActive }) =>
-                `block px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                  isActive
+            <div>
+              <button
+                type="button"
+                onClick={() => setMobileFleetOpen(!mobileFleetOpen)}
+                className={`flex items-center justify-between w-full px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                  isFleetActive
                     ? 'text-primary-700 bg-primary-50'
                     : 'text-gray-600 hover:text-primary-700 hover:bg-gray-50'
-                }`
-              }
-            >
-              {t.nav.fleet}
-            </NavLink>
+                }`}
+              >
+                {t.nav.fleet}
+                <ChevronDown size={16} className={`transition-transform ${mobileFleetOpen ? 'rotate-180' : ''}`} />
+              </button>
+              {mobileFleetOpen && (
+                <div className="ml-4 mt-1 space-y-1 border-l-2 border-primary-100 pl-3">
+                  {drones.map(drone => (
+                    <NavLink
+                      key={drone.id}
+                      to={drone.path}
+                      onClick={() => setMobileOpen(false)}
+                      className={({ isActive }) =>
+                        `block px-3 py-2 rounded-lg text-sm transition-colors ${
+                          isActive
+                            ? 'text-primary-700 bg-primary-50'
+                            : 'text-gray-500 hover:text-primary-700 hover:bg-gray-50'
+                        }`
+                      }
+                    >
+                      {drone.name}
+                    </NavLink>
+                  ))}
+                </div>
+              )}
+            </div>
 
             <NavLink
               to="/kontakt"

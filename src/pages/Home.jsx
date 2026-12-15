@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import { Target, Users, Zap, Headphones, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import ServiceCard from '../components/ServiceCard'
@@ -13,6 +14,13 @@ export default function Home() {
 
   return (
     <>
+      <Helmet>
+        <title>Alta Vista — Dron usluge za poljoprivrednike | Prskanje, mapiranje, nadzor</title>
+        <meta name="description" content="Profesionalne dron usluge za farmere u Vojvodini i Srbiji — prskanje useva, multispektralna analiza, periodični nadzor i 3D modeliranje. Pozovite 066 571 9163." />
+        <meta property="og:title" content="Alta Vista — Dron usluge za poljoprivrednike" />
+        <meta property="og:description" content="Prskanje useva, multispektralna analiza i nadzor dronom za farmere u Srbiji." />
+        <link rel="canonical" href="https://dron-alta-vista.rs/" />
+      </Helmet>
       <section className="relative overflow-hidden bg-gray-900 py-28 sm:py-36 lg:py-44">
         <img src={images.heroHome} alt="" className="absolute inset-0 w-full h-full object-cover opacity-30" />
         <div className="absolute inset-0 bg-gradient-to-br from-primary-950/90 via-primary-900/80 to-primary-800/70" />

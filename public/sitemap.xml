@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ═══════════════════════════════════════════════════════
+       GLAVNE STRANICE
+       ═══════════════════════════════════════════════════════ -->
+  <url><loc>https://dron-alta-vista.rs/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://dron-alta-vista.rs/sencenje</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/modeliranje</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://dron-alta-vista.rs/flota</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/flota/agras-t100</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/flota/mavic-3m</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/kontakt</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- ═══════════════════════════════════════════════════════
+       LOKACIJA STRANICE — PRSKANJE (24 gradova)
+       ═══════════════════════════════════════════════════════ -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/vojvodina</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/novi-sad</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/subotica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/pancevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sombor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kikinda</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vrbas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/becej</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/indjija</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sremska-mitrovica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/beograd</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sabac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krusevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/pozarevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/smederevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/leskovac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/nis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vranje</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/prokuplje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- LOKACIJA — MAPIRANJE -->
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vojvodina</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/novi-sad</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/subotica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/pancevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/sombor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kikinda</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vrbas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/sremska-mitrovica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/beograd</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/sabac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/krusevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/leskovac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/nis</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- LOKACIJA — NADZOR -->
+  <url><loc>https://dron-alta-vista.rs/nadzor/vojvodina</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/novi-sad</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/subotica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/pancevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/sombor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/kikinda</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/vrbas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/sremska-mitrovica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/beograd</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/sabac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/krusevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/leskovac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/nis</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/vranje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/prokuplje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- ═══════════════════════════════════════════════════════
+       KULTURA STRANICE (usluga/kultura)
+       ═══════════════════════════════════════════════════════ -->
+  <!-- Prskanje po kulturi -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/uljana-repica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/paprika</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <!-- Mapiranje po kulturi -->
+  <url><loc>https://dron-alta-vista.rs/mapiranje/psenica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/suncokret</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/soja</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kukuruz</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vocnjak</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Nadzor po kulturi -->
+  <url><loc>https://dron-alta-vista.rs/nadzor/psenica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/suncokret</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/soja</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/uljana-repica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/kukuruz</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/vocnjak</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/sljiva</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/secerna-repa</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/paprika</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/krompir</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/kupus</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- ═══════════════════════════════════════════════════════
+       KULTURA + GRAD KOMBOSI
+       ═══════════════════════════════════════════════════════ -->
+  <!-- Pšenica + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/kikinda</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/sremska-mitrovica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/beograd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/psenica/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Suncokret + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/suncokret/kikinda</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Soja + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja/pancevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/soja/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Uljana repica + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/uljana-repica/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/uljana-repica/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/uljana-repica/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/uljana-repica/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Kukuruz + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/beograd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kukuruz/jagodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Voćnjak + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/krusevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/vocnjak/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Šljiva + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sljiva/krusevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Šećerna repa + grad (Vojvodina) -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/subotica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/kikinda</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/vrbas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/secerna-repa/becej</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Paprika + grad (Jug Srbije) -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/paprika/leskovac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/paprika/nis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/paprika/vranje</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/paprika/prokuplje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Krompir + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/leskovac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/nis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/vranje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/prokuplje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/cacak</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/krompir/valjevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Kupus + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/leskovac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/nis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/vranje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/prokuplje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/kupus/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Mapiranje kukuruz + grad -->
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kukuruz/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kukuruz/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kukuruz/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/kukuruz/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Mapiranje pšenica + grad -->
+  <url><loc>https://dron-alta-vista.rs/mapiranje/psenica/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/psenica/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/psenica/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Mapiranje voćnjak + grad -->
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vocnjak/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vocnjak/cacak</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/mapiranje/vocnjak/valjevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- ═══════════════════════════════════════════════════════
+       BOLESTI/ŠTETOČINE STRANICE (usluga/bolest)
+       ═══════════════════════════════════════════════════════ -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/pepelnica</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/plamenjaca</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/pepelnica</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/fuzarioza</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/monilija</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/sklerotinija</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/lisne-vasi</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/moljac-kukuruza</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- ═══════════════════════════════════════════════════════
+       BOLEST + GRAD KOMBOSI
+       ═══════════════════════════════════════════════════════ -->
+  <!-- Plamenjača + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/leskovac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/nis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/plamenjaca/vranje</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Fuzarioza + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/subotica</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/fuzarioza/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Monilija + grad (voće) -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/kragujevac</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/cacak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/valjevo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/jagodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/leskovac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/monilija/krusevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Sklerotinija + grad (Vojvodina) -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija/pancevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/sklerotinija/sombor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Lisne vaši + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi/beograd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/lisne-vasi/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Moljac kukuruza + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza/novi-sad</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/moljac-kukuruza/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Korovi + grad -->
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/vojvodina</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/novi-sad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/zrenjanin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/beograd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/sabac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/leskovac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/prskanje/korovi/nis</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Nadzor bolesti + grad -->
+  <url><loc>https://dron-alta-vista.rs/nadzor/plamenjaca/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/plamenjaca/leskovac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/monilija/kragujevac</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/monilija/cacak</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/monilija/valjevo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/fuzarioza/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dron-alta-vista.rs/nadzor/moljac-kukuruza/vojvodina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+</urlset>

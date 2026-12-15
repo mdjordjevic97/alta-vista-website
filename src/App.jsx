@@ -10,6 +10,10 @@ import Shading from './pages/Shading'
 import Fleet from './pages/Fleet'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
+import Modeling3D from './pages/Modeling3D'
+import DroneMavic3M from './pages/DroneMavic3M'
+import DroneAgrasT100 from './pages/DroneAgrasT100'
+import SEOLanding from './pages/SEOLanding'
 
 export default function App() {
   return (
@@ -23,8 +27,13 @@ export default function App() {
           <Route path="/prskanje" element={<Spraying />} />
           <Route path="/nadzor" element={<Monitoring />} />
           <Route path="/sencenje" element={<Shading />} />
+          <Route path="/modeliranje" element={<Modeling3D />} />
           <Route path="/flota" element={<Fleet />} />
+          <Route path="/flota/mavic-3m" element={<DroneMavic3M />} />
+          <Route path="/flota/agras-t100" element={<DroneAgrasT100 />} />
           <Route path="/kontakt" element={<Contact />} />
+          <Route path="/:usluga/:kultura/:lokacija" element={<SEOLanding />} />
+          <Route path="/:usluga/:slug" element={<SEOLanding />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

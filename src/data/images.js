@@ -13,4 +13,5 @@ export const images = {
   cropRows: unsplash('photo-1574943320219-553eb213f72d', 800),
   ndviField: unsplash('photo-1499529112087-3cb3b73cec95', 800),
   greenhouse: '/greenhouse.jpg',
+  building3d: unsplash('photo-1527576539890-dfa815648363', 800),
 }

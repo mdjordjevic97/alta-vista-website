@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import { Phone, Mail } from 'lucide-react'
 import HeroSection from '../components/HeroSection'
 import { useTranslation } from '../i18n/LanguageContext'
@@ -12,6 +13,12 @@ export default function Contact() {
 
   return (
     <>
+      <Helmet>
+        <title>Kontakt | Alta Vista</title>
+        <meta name="description" content="Kontaktirajte Alta Vista za dron usluge — prskanje, mapiranje i nadzor useva. Pozovite 066 571 9163 ili pišite na info@dron-alta-vista.rs." />
+        <meta property="og:title" content="Kontakt | Alta Vista" />
+        <link rel="canonical" href="https://dron-alta-vista.rs/kontakt" />
+      </Helmet>
       <HeroSection title={t.contact.heroTitle} subtitle={t.contact.heroSubtitle} />
       <section className="py-16 sm:py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
