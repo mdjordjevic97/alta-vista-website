@@ -14,6 +14,7 @@ import Modeling3D from './pages/Modeling3D'
 import DroneMavic3M from './pages/DroneMavic3M'
 import DroneAgrasT100 from './pages/DroneAgrasT100'
 import SEOLanding from './pages/SEOLanding'
+import SprayCalculator from './pages/SprayCalculator'
 
 export default function App() {
   return (
@@ -32,6 +33,7 @@ export default function App() {
           <Route path="/flota/mavic-3m" element={<DroneMavic3M />} />
           <Route path="/flota/agras-t100" element={<DroneAgrasT100 />} />
           <Route path="/kontakt" element={<Contact />} />
+          <Route path="/kalkulator-prskanja" element={<SprayCalculator />} />
           <Route path="/:usluga/:kultura/:lokacija" element={<SEOLanding />} />
           <Route path="/:usluga/:slug" element={<SEOLanding />} />
           <Route path="*" element={<NotFound />} />
