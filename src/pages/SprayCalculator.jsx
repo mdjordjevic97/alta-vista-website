@@ -8,6 +8,8 @@ import {
   formatAmount,
   formatNumber,
   parseNumber,
+  splitIntoFullLoads,
+  tanksNeeded,
   toHectares,
   waterLiters,
 } from '../utils/dosage'
@@ -20,6 +22,14 @@ const AREA_UNITS = [
 const PER_AREA_OPTIONS = [
   { value: 'ha', label: 'po ha' },
   { value: 'ar', label: 'po aru' },
+]
+const DRONE_PRESETS = [
+  { name: 'DJI Agras T100', capacity: 100 },
+  { name: 'DJI Agras T50', capacity: 40 },
+]
+const MIX_MODES = [
+  { value: 'drone', label: 'Direktno u dronu' },
+  { value: 'mixer', label: 'U mešaču' },
 ]
 const DOSE_UNIT_OPTIONS = Object.keys(DOSE_UNITS).map(unit => ({ value: unit, label: unit }))
 
@@ -114,7 +124,8 @@ function calculateChemical(chemical, areaHa) {
   if (!areaHa || !amount) return null
   const { base } = DOSE_UNITS[chemical.unit]
   const perHa = dosePerHa({ ...chemical, amount })
-  return { total: formatAmount(perHa * areaHa, base), perHa: formatAmount(perHa, base).main }
+  const total = perHa * areaHa
+  return { amount: total, base, total: formatAmount(total, base), perHa: formatAmount(perHa, base).main }
 }
 
 function ChemicalsCard({ chemicals, setChemicals }) {
@@ -184,6 +195,8 @@ function buildRows(areaHa, waterRate, chemicals) {
     name: 'Voda',
     detail: waterRate && `${formatNumber(waterRate)} l/ha`,
     main: waterRate && `${formatNumber(waterLiters(areaHa, waterRate))} l`,
+    amount: waterRate && waterLiters(areaHa, waterRate),
+    base: 'l',
     missing: 'Unesite l/ha za vodu',
   }
   return [water, ...chemicals.map((chemical, index) => {
@@ -194,11 +207,108 @@ function buildRows(areaHa, waterRate, chemicals) {
       detail: result && `${result.perHa}/ha`,
       main: result?.total.main,
       alt: result?.total.alt,
+      amount: result?.amount,
+      base: result?.base,
       missing: 'Unesite dozu',
       // Potpuno prazan preparat se izostavlja sa slike.
       blank: !chemical.name.trim() && !chemical.amount.trim(),
     }
   })]
+}
+
+const amountInLiters = row => (row.base === 'l' ? row.amount : row.base === 'ml' ? row.amount / 1000 : 0)
+
+function scaleRows(rows, factor) {
+  return rows.map(row => ({
+    id: row.id,
+    name: row.name,
+    ...(row.base === 'l'
+      ? { main: `${formatNumber(row.amount * factor)} l` }
+      : formatAmount(row.amount * factor, row.base)),
+  }))
+}
+
+// rows moraju biti potpuni. Vraća naslov, osnovne redove i grupe punjenja sa sadržajem.
+function planLoads(rows, mixing, areaHa) {
+  const totalLiters = rows.reduce((sum, row) => sum + amountInLiters(row), 0)
+  const { mode, capacity } = mixing
+  const inDrone = mode === 'drone'
+  const load = (title, liters) => ({
+    title,
+    info: [`${formatNumber(liters)} l mešavine, pokriva ${describeArea((areaHa * liters) / totalLiters)}`],
+    rows: scaleRows(rows, liters / totalLiters),
+  })
+
+  const info = [
+    !inDrone
+      ? `Kapacitet mešača: ${formatNumber(capacity)} l`
+      : mixing.fillPercent < 100
+        ? `Rezervoar drona: ${formatNumber(mixing.tankCapacity)} l, puni se ${mixing.fillPercent}% (${formatNumber(capacity)} l)`
+        : `Kapacitet rezervoara drona: ${formatNumber(capacity)} l`,
+  ]
+  const groups = []
+  if (inDrone) {
+    // Dron se puni jednako da koncentracija bude ista u svakom rezervoaru.
+    const count = tanksNeeded(totalLiters, capacity)
+    if (count === 1) {
+      info.push(`Sve staje u jedan rezervoar: ${formatNumber(totalLiters)} l`)
+    } else {
+      info.push(`Broj rezervoara: ${count}`)
+      groups.push(load(`U svaki rezervoar (${count}×)`, totalLiters / count))
+    }
+  } else {
+    // Mešač se puni do vrha koliko god puta može, pa se dospe ostatak.
+    const { full, remainder } = splitIntoFullLoads(totalLiters, capacity)
+    if (full === 0 || (full === 1 && !remainder)) {
+      info.push(`Sve staje u jedan mešač: ${formatNumber(totalLiters)} l`)
+    } else {
+      info.push(`Broj punjenja: ${full + (remainder ? 1 : 0)}`)
+      groups.push(load(full === 1 ? 'Pun mešač' : `Pun mešač (${full}×)`, capacity))
+      if (remainder) groups.push(load('Dopuna (poslednje punjenje)', remainder))
+    }
+  }
+  if (rows.some(row => row.base === 'g')) info.push('Praškasti preparati nisu uračunati u zapreminu.')
+  return { title: inDrone ? 'Po rezervoaru' : 'Mešač', info, groups }
+}
+
+function LoadSummary({ plan }) {
+  const [capacityLine, mainLine, ...notes] = plan.info
+  return (
+    <div className="rounded-xl border border-primary-200 p-4" aria-live="polite">
+      <p className="text-sm text-gray-700">{capacityLine}</p>
+      <p className="mt-1 text-xl font-bold text-primary-800">{mainLine}</p>
+      {plan.groups.map(group => (
+        <div key={group.title} className="mt-4 border-t border-primary-200 pt-3">
+          <p className="font-semibold text-gray-900">{group.title}</p>
+          <p className="text-sm text-gray-700">{group.info[0]}</p>
+          <ul className="divide-y divide-primary-100">
+            {group.rows.map(row => <ResultRow key={row.id} {...row} />)}
+          </ul>
+        </div>
+      ))}
+      {notes.map(note => <p key={note} className="mt-2 text-sm text-gray-600">{note}</p>)}
+    </div>
+  )
+}
+
+function SegmentedControl({ label, value, onChange, options }) {
+  return (
+    <div role="group" aria-label={label} className="grid grid-cols-2 gap-1 rounded-xl bg-gray-100 p-1">
+      {options.map(option => (
+        <button
+          key={option.value}
+          type="button"
+          aria-pressed={value === option.value}
+          onClick={() => onChange(option.value)}
+          className={`h-11 rounded-lg text-sm font-semibold transition-colors ${
+            value === option.value ? 'bg-white text-primary-700 shadow-sm' : 'text-gray-600 hover:text-gray-900'
+          }`}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
+  )
 }
 
 function TextField({ label, value, onChange, placeholder }) {
@@ -216,7 +326,7 @@ function TextField({ label, value, onChange, placeholder }) {
   )
 }
 
-function SaveButtons({ info, rows }) {
+function SaveButtons({ sections, rows }) {
   const [error, setError] = useState('')
   const incomplete = rows.some(row => !row.main)
 
@@ -227,9 +337,8 @@ function SaveButtons({ info, rows }) {
       const pad = number => String(number).padStart(2, '0')
       const [day, month, year] = [pad(now.getDate()), pad(now.getMonth() + 1), now.getFullYear()]
       const blob = await createPlanImage({
-        info,
         dateText: `${day}.${month}.${year}.`,
-        rows,
+        sections,
       })
       await action(blob, `alta-vista-plan-${year}-${month}-${day}.png`)
     } catch (e) {
@@ -270,7 +379,7 @@ function SaveButtons({ info, rows }) {
   )
 }
 
-function ResultCard({ areaHa, waterRate, chemicals }) {
+function ResultCard({ areaHa, waterRate, chemicals, mixing }) {
   const [parcelName, setParcelName] = useState('')
   const [job, setJob] = useState('')
   const rows = areaHa ? buildRows(areaHa, waterRate, chemicals) : []
@@ -278,6 +387,14 @@ function ResultCard({ areaHa, waterRate, chemicals }) {
     parcelName.trim() && `Parcela: ${parcelName.trim()}`,
     job.trim() && `Šta se radi: ${job.trim()}`,
     areaHa && `Površina: ${describeArea(areaHa)}`,
+  ].filter(Boolean)
+  const saveRows = rows.filter(row => !row.blank)
+  const complete = areaHa && saveRows.every(row => row.main)
+  const plan = complete && mixing.capacity && planLoads(saveRows, mixing, areaHa)
+  const sections = [
+    { title: 'Plan prskanja', info, rows: saveRows },
+    plan && { title: plan.title, info: plan.info, rows: [] },
+    ...(plan ? plan.groups : []),
   ].filter(Boolean)
   return (
     <Card icon={ClipboardList} title="Ukupno potrebno">
@@ -291,13 +408,19 @@ function ResultCard({ areaHa, waterRate, chemicals }) {
           </ul>
         )}
       </div>
+      {plan && <LoadSummary plan={plan} />}
+      {areaHa && !mixing.capacity && (
+        <p className="text-sm text-gray-600">
+          {mixing.mode === 'drone' ? 'Unesite kapacitet rezervoara drona' : 'Unesite kapacitet mešača'} da vidite podelu po punjenjima.
+        </p>
+      )}
       {areaHa && (
         <>
           <div className="grid gap-4 sm:grid-cols-2">
             <TextField label="Ime parcele (opciono)" value={parcelName} onChange={setParcelName} placeholder="npr. Njiva kod puta" />
             <TextField label="Šta se radi (opciono)" value={job} onChange={setJob} placeholder="npr. zaštita pšenice od korova" />
           </div>
-          <SaveButtons info={info} rows={rows.filter(row => !row.blank)} />
+          <SaveButtons sections={sections} rows={saveRows} />
         </>
       )}
     </Card>
@@ -309,9 +432,21 @@ export default function SprayCalculator() {
   const [areaUnit, setAreaUnit] = useState('ha')
   const [waterRate, setWaterRate] = useState('20')
   const [chemicals, setChemicals] = useState([newChemical(1)])
+  const [mixMode, setMixMode] = useState('drone')
+  const [droneCapacity, setDroneCapacity] = useState('100')
+  const [mixerCapacity, setMixerCapacity] = useState('')
+  const [fillPercent, setFillPercent] = useState(100)
 
   const areaValue = parseNumber(area)
   const areaHa = areaValue && toHectares(areaValue, areaUnit)
+  const inDrone = mixMode === 'drone'
+  const capacityText = inDrone ? droneCapacity : mixerCapacity
+  const setCapacity = inDrone ? setDroneCapacity : setMixerCapacity
+  const tankCapacity = parseNumber(capacityText)
+  // Dron se puni do izabranog procenta; mešač uvek do vrha.
+  const mixing = inDrone
+    ? { mode: mixMode, tankCapacity, fillPercent, capacity: tankCapacity && (tankCapacity * fillPercent) / 100 }
+    : { mode: mixMode, capacity: tankCapacity }
 
   return (
     <>
@@ -322,7 +457,7 @@ export default function SprayCalculator() {
       <div className="bg-gray-50 py-8 sm:py-12">
         <div className="mx-auto max-w-3xl space-y-6 px-4 sm:px-6">
           <h1 className="text-3xl font-bold text-gray-900">Kalkulator prskanja</h1>
-          <Card icon={Droplets} title="Parcela i voda">
+          <Card icon={Droplets} title="Parcela, voda i mešanje">
             <div className="grid gap-4 sm:grid-cols-2">
               <Field label="Površina parcele">
                 <NumberInput label="Površina parcele" value={area} onChange={setArea} placeholder="npr. 3,5" />
@@ -333,9 +468,70 @@ export default function SprayCalculator() {
                 <span className="flex h-12 w-20 shrink-0 items-center text-gray-600">l/ha</span>
               </Field>
             </div>
+            <div>
+              <p className="mb-1.5 text-sm font-medium text-gray-700">Gde mešate?</p>
+              <SegmentedControl label="Gde mešate?" value={mixMode} onChange={setMixMode} options={MIX_MODES} />
+            </div>
+            <div>
+              <Field label={inDrone ? 'Kapacitet rezervoara drona' : 'Kapacitet mešača'}>
+                <NumberInput
+                  label={inDrone ? 'Kapacitet rezervoara drona' : 'Kapacitet mešača'}
+                  value={capacityText}
+                  onChange={setCapacity}
+                  placeholder={inDrone ? 'npr. 100' : 'npr. 500'}
+                />
+                <span className="flex h-12 w-20 shrink-0 items-center text-gray-600">l</span>
+              </Field>
+              {inDrone && (
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {DRONE_PRESETS.map(preset => {
+                    const active = parseNumber(droneCapacity) === preset.capacity
+                    return (
+                      <button
+                        key={preset.name}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => setDroneCapacity(String(preset.capacity))}
+                        className={`h-10 rounded-full border px-4 text-sm font-medium transition-colors ${
+                          active
+                            ? 'border-primary-600 bg-primary-50 text-primary-700'
+                            : 'border-gray-300 text-gray-700 hover:border-primary-400'
+                        }`}
+                      >
+                        {preset.name} ({preset.capacity} l)
+                      </button>
+                    )
+                  })}
+                </div>
+              )}
+              {inDrone && (
+                <div className="mt-4">
+                  <label htmlFor="fill-percent" className="flex items-baseline justify-between text-sm font-medium text-gray-700">
+                    Koliko punite rezervoar
+                    <span className="text-base font-semibold text-primary-700">
+                      {fillPercent}%{mixing.capacity ? ` = ${formatNumber(mixing.capacity)} l` : ''}
+                    </span>
+                  </label>
+                  <input
+                    id="fill-percent"
+                    type="range"
+                    min="10"
+                    max="100"
+                    step="5"
+                    value={fillPercent}
+                    onChange={e => setFillPercent(Number(e.target.value))}
+                    className="mt-2 h-8 w-full cursor-pointer accent-primary-600"
+                  />
+                  <div className="flex justify-between text-xs text-gray-500">
+                    <span>10%</span>
+                    <span>100%</span>
+                  </div>
+                </div>
+              )}
+            </div>
           </Card>
           <ChemicalsCard chemicals={chemicals} setChemicals={setChemicals} />
-          <ResultCard areaHa={areaHa} waterRate={parseNumber(waterRate)} chemicals={chemicals} />
+          <ResultCard areaHa={areaHa} waterRate={parseNumber(waterRate)} chemicals={chemicals} mixing={mixing} />
         </div>
       </div>
     </>

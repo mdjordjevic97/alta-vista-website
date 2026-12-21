@@ -42,3 +42,15 @@ export function formatAmount(baseValue, base) {
   const large = `${formatNumber(baseValue / 1000, 4)} ${LARGE_UNIT[base]}`
   return baseValue >= 1000 ? { main: large, alt: small } : { main: small, alt: large }
 }
+
+// Koliko punjenja treba; mala tolerancija da 100,0000001 l ne bi tražilo dodatni rezervoar.
+export function tanksNeeded(totalLiters, capacityLiters) {
+  return Math.max(1, Math.ceil(totalLiters / capacityLiters - 1e-9))
+}
+
+// Koliko punih punjenja staje i koliko ostaje za dopunu (0 ako se deli tačno).
+export function splitIntoFullLoads(totalLiters, capacityLiters) {
+  const full = Math.floor(totalLiters / capacityLiters + 1e-9)
+  const remainder = totalLiters - full * capacityLiters
+  return { full, remainder: remainder > 1e-6 ? remainder : 0 }
+}
