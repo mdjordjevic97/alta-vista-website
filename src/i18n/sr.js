@@ -3,6 +3,7 @@ export default {
     home: 'Početna',
     services: 'Usluge',
     fleet: 'Flota',
+    calculator: 'Kalkulator prskanja',
     contact: 'Kontakt',
     openMenu: 'Otvori meni',
     closeMenu: 'Zatvori meni',

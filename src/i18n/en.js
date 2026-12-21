@@ -3,6 +3,7 @@ export default {
     home: 'Home',
     services: 'Services',
     fleet: 'Fleet',
+    calculator: 'Spraying calculator',
     contact: 'Contact',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',

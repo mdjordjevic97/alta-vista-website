@@ -3,6 +3,7 @@ export default {
     home: 'Kezdőlap',
     services: 'Szolgáltatások',
     fleet: 'Flotta',
+    calculator: 'Permetezési kalkulátor',
     contact: 'Kapcsolat',
     openMenu: 'Menü megnyitása',
     closeMenu: 'Menü bezárása',

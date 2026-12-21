@@ -3,6 +3,7 @@ export default {
     home: 'Acasă',
     services: 'Servicii',
     fleet: 'Flotă',
+    calculator: 'Calculator de stropire',
     contact: 'Contact',
     openMenu: 'Deschide meniul',
     closeMenu: 'Închide meniul',

@@ -146,6 +146,19 @@ export default function Navbar() {
             </div>
 
             <NavLink
+              to="/kalkulator-prskanja"
+              className={({ isActive }) =>
+                `px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'text-primary-700 bg-primary-50'
+                    : 'text-gray-600 hover:text-primary-700 hover:bg-gray-50'
+                }`
+              }
+            >
+              {t.nav.calculator}
+            </NavLink>
+
+            <NavLink
               to="/kontakt"
               className={({ isActive }) =>
                 `inline-flex items-center px-4 py-2 rounded-lg text-sm font-semibold transition-colors ${
@@ -265,6 +278,20 @@ export default function Navbar() {
                 </div>
               )}
             </div>
+
+            <NavLink
+              to="/kalkulator-prskanja"
+              onClick={() => setMobileOpen(false)}
+              className={({ isActive }) =>
+                `block px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'text-primary-700 bg-primary-50'
+                    : 'text-gray-600 hover:text-primary-700 hover:bg-gray-50'
+                }`
+              }
+            >
+              {t.nav.calculator}
+            </NavLink>
 
             <NavLink
               to="/kontakt"

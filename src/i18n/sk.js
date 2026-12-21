@@ -3,6 +3,7 @@ export default {
     home: 'Domov',
     services: 'Sluzby',
     fleet: 'Flotila',
+    calculator: 'Kalkulačka postreku',
     contact: 'Kontakt',
     openMenu: 'Otvorit menu',
     closeMenu: 'Zatvorit menu',
