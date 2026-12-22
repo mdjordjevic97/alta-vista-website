@@ -12,6 +12,14 @@ RewriteCond %{REQUEST_FILENAME} !-d
 # Otherwise, redirect all requests to index.html (SPA routing)
 RewriteRule ^ index.html [QSA,L]
 
+# Service worker se uvek proverava za novu verziju
+<Files "sw.js">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-cache"
+    </IfModule>
+</Files>
+AddType application/manifest+json .webmanifest
+
 # Security headers
 <IfModule mod_headers.c>
     Header set X-Content-Type-Options "nosniff"
